@@ -8,22 +8,26 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/CODER-G45/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/CODER-G45/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/CODER-G45/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/CODER-G45/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/CODER-G45/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/CODER-G45/Leetcode/tree/master/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/CODER-G45/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/CODER-G45/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Greedy
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CODER-G45/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/CODER-G45/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/CODER-G45/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/CODER-G45/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/CODER-G45/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/CODER-G45/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
